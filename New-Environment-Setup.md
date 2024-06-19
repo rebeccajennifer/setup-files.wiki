@@ -19,6 +19,7 @@ Use `sudo` before all `apt` commands if you do not have a root password.
 
 ```
 su
+apt install build-essential
 apt install vim
 apt install emacs
 apt install nano
@@ -26,7 +27,7 @@ apt install gedit
 apt install git
 apt install zsh
 apt install curl
-apt install tmux
+apt install tmuxl
 
 ```
 
