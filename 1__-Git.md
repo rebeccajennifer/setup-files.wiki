@@ -1,14 +1,16 @@
-## Git
+# Git
 
-After installing Git (`sudo apt install git`), edit the configuration
+This page describes how to configure Git after installation (e.g. `sudo apt install git`).
+
+## Git Config
 ```
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
-### SSH Key
+## SSH Key
 
-#### GitHub
+### GitHub
 
 [Source](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
@@ -58,7 +60,7 @@ Click `New SSH key` button
 ![image](https://github.com/rebeccajr/setup-files/assets/26588191/a3783b60-4c7f-42e6-9bbe-7428a89eac61)
 
 
-#### Azure DevOps
+### Azure DevOps
 [Source](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/create-ssh-keys-detailed)
 
 ```
@@ -101,7 +103,7 @@ From Azure DevOps web interface
 
 ![image](https://github.com/rebeccajr/setup-files/assets/26588191/63636e8a-72a9-41f1-96c6-cbda6de0ba4a)
 
-### Git
+## Copy 'dot' files
 
 1. Create a folder called `git` in `/home/user`
 ```bash
