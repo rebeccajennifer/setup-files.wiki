@@ -2,19 +2,18 @@
 # New Environment Setup
 ---
 
-# Description
+## Description
 
-This file includes steps for setting up my linux environment on a new machine. It's like my personal on-boarding guide.
+This file includes steps for setting up a new development environment.
 
-# Ubuntu
+## Ubuntu
 
-## Create root password
+### Create root password
 ```bash
 passwd
 ```
 
-
-## Install from apt
+### Install from apt
 Use `sudo` before all `apt` commands if you do not have a root password.
 
 ```
@@ -31,17 +30,17 @@ apt install tmuxl
 
 ```
 
-## Install from snap
+### Install from snap
 ``
 sudo snap install discord
 ``
 
-## From App Center
+### From App Center
 - Steam
 - Slack
 - code
 
-## Download `.deb` files
+### Install from `.deb`
 Chrome
 
 From directory with `.deb` file
@@ -50,9 +49,9 @@ From directory with `.deb` file
 sudo dpkg -i <.deb file>
 ```
 
-## Arduino CLI
+### Arduino CLI
 
-### Install Arduino CLI
+#### Install Arduino CLI
 Source:  [Arduino CLI ](https://arduino.github.io/arduino-cli/0.35/installation/)
 
 1. Create `~/local/` if it doesn't already exist:
@@ -66,9 +65,11 @@ Source:  [Arduino CLI ](https://arduino.github.io/arduino-cli/0.35/installation/
    ```
 
 1. Pre-pended `$PATH` environment variable with this line in `~/.bash_profile`
+
    ```bash
    export PATH=~/local/bin:$PATH
    ```
+
 1. Source `.bash_profile`
    ```bash
    source ~/.bash_profile
@@ -83,13 +84,14 @@ Source:  [Arduino CLI ](https://arduino.github.io/arduino-cli/0.35/installation/
    ```bash
    arduino-cli upgrade
    ```
-### Install Cores
+
+#### Install Cores
 ```
 arduino-cli core install arduino:samd
 arduino-cli core install arduino:esp32
 ```
---
-# Git
+---
+## Git
 
 After installing Git (`sudo apt install git`), edit the configuration
 ```
@@ -97,9 +99,9 @@ git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
-## SSH Key
+### SSH Key
 
-### GitHub
+#### GitHub
 
 [Source](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
@@ -149,7 +151,7 @@ Click `New SSH key` button
 ![image](https://github.com/rebeccajr/setup-files/assets/26588191/a3783b60-4c7f-42e6-9bbe-7428a89eac61)
 
 
-### Azure DevOps
+#### Azure DevOps
 [Source](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/create-ssh-keys-detailed)
 
 ```
@@ -178,6 +180,7 @@ The key's randomart image is:
 ```
 
 Verify
+
 ```
 > eval "$(ssh-agent -s)"
 Agent pid 12956
@@ -191,7 +194,7 @@ From Azure DevOps web interface
 
 ![image](https://github.com/rebeccajr/setup-files/assets/26588191/63636e8a-72a9-41f1-96c6-cbda6de0ba4a)
 
-## Git
+### Git
 
 1. Create a folder called `git` in `/home/user`
 ```bash
@@ -205,16 +208,20 @@ git clone git@github.com:rebeccajr/setup-files.git
 ```
 source cp-dot-files.sh
 ```
-
+---
 ## Visual Studio Code
 
 Extensions
+C/C++ by Microsoft
+Code Runner by Jun Han
+
+
 
 
 ---
-# Windows
+## Windows
 
-## Turn off alert sounds
+### Turn off alert sounds
 
 Windows likes to make an alert sound every time tab complete doesn't work or other silly things. Turn it off in settings.
 
@@ -229,7 +236,7 @@ In the window labeled `Sound` -> tab labeled `Sounds` select the menu option `No
 
 
 ---
-## Cygwin
+### Cygwin
 
 Download cygwin, install packages
 
@@ -242,7 +249,7 @@ Download cygwin, install packages
 
 
 ---
-## Software Downloads
+### Software Downloads
 
 - Spotify
 - Slack
