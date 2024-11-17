@@ -12,7 +12,7 @@ You can edit a git configuration either from the command line or edit a `.gitcon
 
 To edit a parameter from the command line that will edit your git config file, run a command in the following format:
 ```
-git config --global <group>.<parameter> <entry>
+git config --global <section>.<key> <value>
 ```
 
 For instance, if you would like to edit the user name for all commits made from an account, run the command:
@@ -29,7 +29,16 @@ git config --global init.defaultBranch main
 
 #### `.gitconfig` file
 
-The `.gitconfig` file lives in your home directory, or is created upon the first run of a `git config` command.
+The `.gitconfig` file lives in your home directory, or is created upon the first run of a `git config` command. It takes the format"
+```
+[section0]
+    key = value
+
+[section1]
+    key = value
+```
+
+
 
 ### Submodules
 
