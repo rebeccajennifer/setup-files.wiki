@@ -6,6 +6,8 @@ This page describes how to configure Arduino CLI.
 
 Before you can upload a program to a specific Arduino Board, you need to install the relevant core.
 
+These two cores are used for the MKR1010 and Nano ESP32.
+
 ```
 arduino-cli core install arduino:samd
 arduino-cli core install arduino:esp32
