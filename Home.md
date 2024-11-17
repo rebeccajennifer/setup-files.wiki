@@ -1,4 +1,4 @@
-This Wiki describes steps for setting up a new development environment.
+This Wiki describes my steps for setting up a new development environment. Note that your required apps might be different for your use.
 
 ## Submodules
 This repository has a submodule, `color-scheme-creator` which contains a program to generate a color scheme for different shell environments. See the wiki for that repository for more information on the Color Scheme Creator.
