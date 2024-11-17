@@ -4,6 +4,33 @@ This page describes general development notes. My intention is to move these not
 
 ## Git
 
+### Configuration
+
+You can edit a git configuration either from the command line or edit a `.gitconfig` that lives in your home directory.
+
+#### Command Line Entry
+
+To edit a parameter from the command line that will edit your git config file, run a command in the following format:
+```
+git config --global <group>.<parameter> <entry>
+```
+
+For instance, if you would like to edit the user name for all commits made from an account, run the command:
+
+```bash
+git config --global user.name "Your Name"
+```
+
+Similarly, if you would like to change the default name to `main` (instead of the usual default `master`) run the following command:
+
+```bash
+git config --global init.defaultBranch main
+```
+
+#### `.gitconfig` file
+
+The `.gitconfig` file lives in your home directory, or is created upon the first run of a `git config` command.
+
 ### Submodules
 
 #### Add Submodule
