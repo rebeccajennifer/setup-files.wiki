@@ -83,11 +83,7 @@ Source:  [Arduino CLI ](https://arduino.github.io/arduino-cli/0.35/installation/
    arduino-cli upgrade
    ```
 
-#### Install Cores
-```
-arduino-cli core install arduino:samd
-arduino-cli core install arduino:esp32
-```
+1. See the `Arduino CLI` wiki page for information on configuration.
 
 ---
 ## Windows
