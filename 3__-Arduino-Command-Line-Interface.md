@@ -37,6 +37,8 @@ Name: "Adafruit AW9523"
 
 ```
 
+In this case, the name of the library is `Adafruit AW9523`.
+
 ## Library Installation
 ```
 arduino-cli lib install "library name"
