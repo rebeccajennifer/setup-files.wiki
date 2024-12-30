@@ -20,3 +20,7 @@ Point Vim extension to local `.vimrc` file.
 ## Code Runner Configuration
 - Enable `Clear Previous Output`
 - Disable `Show Execution Message`
+
+## Python
+
+![image](https://github.com/user-attachments/assets/b3968166-3932-401c-bfa0-6ba7f140ca9b)
