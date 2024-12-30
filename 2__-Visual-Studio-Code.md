@@ -39,12 +39,13 @@ Point Vim extension to local `.vimrc` file.
 ## Cygwin
 
 Make Cygwin your integrated terminal. Add to `settings.json`.
-```
-  "terminal.integrated.profiles.windows": {
-    "Cygwin": {
-      "path": "C:\\cygwin\\bin\\bash.exe",
-      "args": ["--login"],
-      "env": {"CHERE_INVOKING": "1"}
+
+```json
+  "terminal.integrated.profiles.windows": { "Cygwin":
+      { "path": "C:\\cygwin\\bin\\bash.exe"
+      , "args": ["--login"]
+      , "env": {"CHERE_INVOKING": "1"
+      }
     }
   }
 ```
