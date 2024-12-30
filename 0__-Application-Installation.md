@@ -24,8 +24,7 @@ apt install gedit
 apt install git
 apt install zsh
 apt install curl
-apt install tmuxl
-
+apt install tmux
 ```
 
 ### Install from snap
@@ -78,6 +77,7 @@ Source:  [Arduino CLI ](https://arduino.github.io/arduino-cli/0.35/installation/
    > which arduino-cli
    /home/flux/local/bin/arduino-cli
    ```
+
 1. Update `arduino-cli`
    ```bash
    arduino-cli upgrade
@@ -112,14 +112,14 @@ Download cygwin, install packages
 - tar
 - git
 - vim
-
-
+- dos2unix
 
 ---
 ### Software Downloads
 
+- Python
+- Visual Studio Code
+- Chrome
 - Spotify
 - Slack
 - Steam
-
-
