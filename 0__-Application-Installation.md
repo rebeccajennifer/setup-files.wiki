@@ -1,12 +1,12 @@
 ---
 # Application Installation
----
 
 This page lists applications to install on a new workstation
 
 ## Ubuntu
 
 ### Create root password
+
 ```bash
 passwd
 ```
