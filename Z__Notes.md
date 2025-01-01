@@ -14,4 +14,10 @@ Traceback (most recent call last):
 ModuleNotFoundError: No module named 'exceptiongroup'
 ```
 
-Pytest was not installed properly
+Pytest was not installed properly.
+
+
+[Cygwin `pytest` documentation](https://www.cygwin.com/packages/summary/python39-pytest.html)
+
+Dependencies:
+[python39](https://www.cygwin.com/packages/summary/python39.html), [python39-iniconfig](https://www.cygwin.com/packages/summary/python39-iniconfig.html), [python39-packaging](https://www.cygwin.com/packages/summary/python39-packaging.html), [python39-pluggy](https://www.cygwin.com/packages/summary/python39-pluggy.html), [python39-toml](https://www.cygwin.com/packages/summary/python39-toml.html)
