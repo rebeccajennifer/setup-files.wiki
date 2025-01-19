@@ -67,6 +67,8 @@ Run this command
 sudo chmod 4755 /opt/drawio/chrome-sandbox
 ```
 
+[Source](https://github.com/jgraph/drawio-desktop/issues/150)
+
 ### Arduino CLI
 
 #### Install Arduino CLI
