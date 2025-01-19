@@ -38,12 +38,33 @@ sudo snap install discord
 - code
 
 ### Install from `.deb`
-Chrome
+#### Chrome
 
 From directory with `.deb` file
 
 ```
 sudo dpkg -i <.deb file>
+```
+
+#### DrawIO
+Download `.deb` from [here](https://github.com/jgraph/drawio-desktop/releases/tag/v26.0.4).
+
+Run with
+
+```bash
+drawio
+```
+
+If you get this error
+
+```bash
+FATAL:setuid_sandbox_host.cc(163)] The SUID sandbox helper binary was found, but is not configured correctly. Rather than run without sandboxing I'm aborting now. You need to make sure that /opt/drawio/chrome-sandbox is owned by root and has mode 4755.
+```
+
+Run this command
+
+```bash
+sudo chmod 4755 /opt/drawio/chrome-sandbox
 ```
 
 ### Arduino CLI
