@@ -17,6 +17,7 @@ Use `sudo` before all `apt` commands if you do not have a root password.
 ```
 su
 apt install build-essential
+apt install cmake
 apt install vim
 apt install emacs
 apt install nano
