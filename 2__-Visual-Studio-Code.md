@@ -13,7 +13,7 @@ Windows | `C:\\Users\<user-name>\\AppData\\Roaming\\Code\\User\\settings.json`
 
 These are some settings I like to use:
 
-```
+```json
 
 {   "editor.renderWhitespace": "all"
   , "editor.rulers": [72, 80]
