@@ -26,6 +26,7 @@ apt install git
 apt install zsh
 apt install curl
 apt install tmux
+apt install graphviz # Make block diagrams using a scripting language
 ```
 
 ### Install from snap
