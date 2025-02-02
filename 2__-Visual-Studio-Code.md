@@ -26,6 +26,7 @@ These are some settings I like to use:
 
   , "[markdown]":
     {  "editor.wordWrap": "off"
+    }
 }
 ```
 
