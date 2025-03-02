@@ -14,19 +14,18 @@ Windows | `C:\\Users\<user-name>\\AppData\\Roaming\\Code\\User\\settings.json`
 These are some settings I like to use:
 
 ```json
+{ "editor.renderWhitespace"     : "all"
+, "editor.rulers"               : [72, 80]
+, "files.trimTrailingWhitespace": true
 
-{   "editor.renderWhitespace": "all"
-  , "editor.rulers": [72, 80]
-  , "files.trimTrailingWhitespace": true
+, "vim.vimrc.enable"  : true
+, "vim.vimrc.path"    : "$HOME/.vimrc"
 
-  , "vim.vimrc.enable"  : true
-  , "vim.vimrc.path"    : "$HOME/.vimrc"
+, "editor.codeActionsOnSave": { "source.fixAll.markdownlint": true }
 
-  , "editor.codeActionsOnSave": { "source.fixAll.markdownlint": true }
-
-  , "[markdown]":
-    {  "editor.wordWrap": "off"
-    }
+, "[markdown]":
+  {  "editor.wordWrap": "off"
+  }
 }
 ```
 
