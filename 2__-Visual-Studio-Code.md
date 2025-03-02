@@ -30,6 +30,13 @@ These are some settings I like to use:
 }
 ```
 
+### Settings Override
+
+The `settings.json` file located at the user level will take precedence.
+To override or add to the settings at the workspace or directory level,
+create a new directory called `.vscode` and add another `settings.json`
+file here.
+
 ## Extensions
 
 Install the following extensions:
