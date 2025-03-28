@@ -110,6 +110,13 @@ Source:  [Arduino CLI ](https://arduino.github.io/arduino-cli/0.35/installation/
 
 1. See the `Arduino CLI` wiki page for information on configuration.
 
+### Calibre
+This app is used to view and print `.epub` files.
+
+```bash
+sudo -v && wget -nv -O- https://download.calibre-ebook.com/linux-installer.sh | sudo sh /dev/stdin
+```
+
 ---
 ## Windows
 
