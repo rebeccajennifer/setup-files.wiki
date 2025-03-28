@@ -1,5 +1,36 @@
 # Notes
 
+## Mount a NAS
+
+Source: https://atlassc.net/2021/08/10/mount-synology-with-cifs-utils-on-ubuntu/
+
+Get the IP address of your nas.
+
+```bash
+sudo apt-get install cifs-utils
+
+sudo mkdir /mnt/<name-of-dir-to-mount-to>
+```
+
+Add this to bottom of `/etc/fstab`. Use `sudo` to edit
+Edit `/etc/fstab`
+
+```bash
+sudo vim /etc/fstab/
+```
+
+```bash
+# Add this to the bottom of /etc/fstab
+//<ipofnas>/Bank0 /mnt/<name-of-dir-to-mount-to> cifs rw,dir_mode=0777,file_mode=0777,vers=2.0,username=<username>,password=<passwd> 0 0
+
+# Reload /etc/fstab
+systemctl daemon-reload
+
+# Mount
+sudo mount -a
+```
+
+
 ```bash
 > pytest-3.9 --help
 Traceback (most recent call last):
