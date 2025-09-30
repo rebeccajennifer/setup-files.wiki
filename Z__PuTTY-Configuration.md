@@ -111,18 +111,19 @@ Label | Color
 
 ### All PuTTY Configurations
 
+#### Session
+
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/b5320b88-7286-426e-854a-0ef39c161685" />
-
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/cbbd6240-3612-43cb-bc6d-efb35c2bf1c8" />
-
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/3db4e15a-9958-4b82-a834-a60f2d23190a" />
 
+#### Terminal
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/73bbd3c3-c75d-4e2e-8fe9-4f9e0108f84b" />
-
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/26a5775a-7fed-480b-bdb4-a381745d4094" />
-
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/4867ccb0-9331-408c-b4dc-eb4c46d083a1" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/388ce05c-3c64-480e-b9e4-3ffc8dd00726" />
+
+#### Window
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/b9ba96f3-f4b1-450c-81d8-cfb213889e33" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/4ca25aa8-2a01-43cf-af5a-aa5acd67cab6" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/2a33e769-f9be-43c8-8ee2-1571ceb1752b" />
@@ -133,6 +134,9 @@ Label | Color
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/534e3219-943c-4a61-b63e-0007279b99c8" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/df6eea31-e2e6-4a46-9222-1c6df015eb27" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/a06047fc-441c-434b-9a7e-b3500d0b8387" />
+
+#### Connection
+
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/9acbadec-3bae-483c-9806-ff899fc9d24f" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/8694d3a6-c9a4-40b8-b625-ff2d25c1645b" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/b645b0e8-408c-4ae4-92f1-868f2aaac67a" />
@@ -140,12 +144,19 @@ Label | Color
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/4294845b-d7b2-4490-9967-7fc2d4b8fe8e" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/c39fdc21-34fe-43e7-ae8d-e0eba3259904" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/6449c8bc-94cf-41ac-8a71-125b4e8c2fd2" />
+
+##### Auth
+
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/3131ce3c-b75c-4c74-85d4-707291aa1663" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/a71149e6-43f6-40a5-97ee-bd09ebcce502" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/e9ff4cf2-ab20-48e9-8bb1-37f2f78937c8" />
+
+
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/ec5785ed-fd48-4cd3-8d06-b00083724880" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/5ed39a89-b82f-42ba-bf52-00a6de15e44f" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/d1cc17f8-cf4c-4099-be03-4c002a37132e" />
+
+##### Bugs
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/7799732a-ca7b-4de1-b9af-3b148b47c405" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/c0334908-ce14-40a6-b86d-62bb7f0a2629" />
 <img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/b428f007-3685-4a18-b5c6-5adb784e83bb" />
