@@ -37,7 +37,7 @@ sudo snap install discord
 ### From App Center
 - Steam
 - Slack
-- code
+- Visual Studio Code ("code")
 
 ### Install from `.deb`
 #### Chrome
@@ -122,7 +122,7 @@ sudo -v && wget -nv -O- https://download.calibre-ebook.com/linux-installer.sh | 
 
 ### Turn off alert sounds
 
-Windows likes to make an alert sound every time tab complete doesn't work or other silly things. Turn it off in settings.
+Windows makes an alert sound every time tab complete doesn't work or other silly things. Turn it off in settings.
 
 Go to Audio - change other sound settings
 or
