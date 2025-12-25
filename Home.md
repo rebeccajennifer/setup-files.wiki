@@ -1,4 +1,4 @@
-This Wiki describes my steps for setting up a new development environment. Note that your required apps might be different for your use.
+See [this page](https://rebeccajennifer.com/reference/environment-setup/) for information on setting up a new environment.
 
 ## Color Scheme Creator
 This repository has a submodule, `color-scheme-creator` which contains a script to generate color scheme configuration files for several command line environments. See the wiki for that repository for more information on Color Scheme Creator.
